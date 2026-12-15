@@ -508,15 +508,24 @@
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const app = { activeView: "", activeCategory: "diniyyah", activeFilter: "Semua", previousFocus: null, scene: null };
       const projects = {
-        diniyyah: {
-          title: "Pelajaran Diniyyah", eyebrow: "Ilmu dan adab",
-          description: "Catatan belajar yang terus bertumbuh — mulai dari ibadah harian hingga kisah dan teladan dalam sejarah Islam.",
-          filters: ["Semua", "Tahfidz", "Fiqh", "Hadith", "SKI"],
+diniyyah: {
+          title: "Pelajaran Diniyyah",
+          eyebrow: "Menuntut ilmu & beradab",
+          description: "Jejak belajar yang terus bertumbuh — merangkum ibadah harian, hafalan, serta teladan dan hikmah sejarah Islam untuk bekal amal.",
+          filters: ["Semua", "TAHFIDZ", "MUTUN"],
           assignments: [
-            { title: "Tahfidz & Tajwid Recitation Log", subject: "Tahfidz", date: "Catatan berjalan", description: "Log murajaah dan latihan tajwid untuk membantu menjaga konsistensi bacaan. Ruang ini dapat diisi dengan target, refleksi, dan perkembangan hafalan." },
-            { title: "Fiqh Ibadah Summary", subject: "Fiqh", date: "Ringkasan materi", description: "Ringkasan materi ibadah yang dipelajari di kelas, disusun kembali dengan bahasa sendiri agar lebih mudah dipahami dan diamalkan." },
-            { title: "Hadith Arba'in Reflection", subject: "Hadith", date: "Refleksi belajar", description: "Catatan pemahaman dan refleksi dari Hadith Arba'in: pesan utama, kosakata penting, dan pelajaran yang dapat diterapkan." },
-            { title: "Sejarah Kebudayaan Islam Essay", subject: "SKI", date: "Tugas esai", description: "Esai pembelajaran sejarah kebudayaan Islam dengan fokus pada tokoh, peristiwa, dan nilai yang relevan untuk masa kini." }
+            {
+              title: "TAHFIDZ",
+              subject: "Tahfidz & Tajwid",
+              date: "Murajaah berjalan",
+              description: "Catatan murajaah dan latihan tajwid untuk menjaga ketepatan bacaan serta keistiqamahan hafalan. Ruang ini menampung target, refleksi, dan progres harian."
+            },
+            {
+              title: "MUTUN",
+              subject: "Fiqh & Matan",
+              date: "Ringkasan & amal",
+              description: "Intisari matan dan materi ibadah dari kelas yang disusun ulang dengan bahasa sederhana agar lebih mudah dipahami, diingat, dan diamalkan."
+            }
           ]
         },
 umum: {
