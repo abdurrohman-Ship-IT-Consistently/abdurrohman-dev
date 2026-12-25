@@ -569,10 +569,25 @@ umum: {
           ]
         }
       };
-      const sampleMessages = [
-        { id: "sample-1", name: "zein", role: "Teman sekelas", recipient: "Untuk pemilik portofolio", message: "Semangat terus belajarnya! Senang lihat tugas-tugasnya dikumpulkan rapi di sini. 🌿", createdAt: "2025-02-14T09:00:00.000Z" },
-        { id: "sample-2", name: "Mr. sandika", role: "Guru", recipient: "Untuk semua pengunjung", message: "Halo semuanya! Semoga hari ini ada satu hal kecil yang bisa kita pelajari dan syukuri. ✨", createdAt: "2025-02-10T09:00:00.000Z" }
-      ];
+const sampleMessages = [
+  {
+    id: "sample-1",
+    name: "Zein",
+    role: "Teman sekelas",
+    recipient: "Untuk pemilik portofolio",
+    message: "Semangat terus belajarnya! Senang banget lihat proyek dan tugasnya tersusun rapi di sini. 🌿",
+    createdAt: "2025-02-14T09:00:00.000Z",
+  },
+  {
+    id: "sample-2",
+    name: "Mr. Sandika",
+    role: "Guru",
+    recipient: "Untuk semua pengunjung",
+    message: "Halo semuanya! Semoga hari ini ada hal baru yang bisa kita pelajari dan syukuri bersama. ✨",
+    createdAt: "2025-02-10T09:00:00.000Z",
+  },
+];
+
 
       const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 
