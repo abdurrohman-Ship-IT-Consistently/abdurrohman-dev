@@ -216,6 +216,12 @@
     .wall-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin: 2.3rem 0 1rem; }
     .wall-head h3 { margin: 0; font-family: var(--serif); font-size: 1.7rem; font-weight: 400; }
     .wall-count { color: var(--muted); font-family: var(--mono); font-size: .65rem; }
+    .wall-actions { display: flex; align-items: center; gap: .55rem; }
+    .admin-button, .delete-message-button { min-height: 32px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font-size: .68rem; cursor: pointer; }
+    .admin-button { padding: .35rem .65rem; }
+    .admin-button.is-active { border-color: var(--rust); color: var(--rust); }
+    .delete-message-button { min-width: 32px; padding: .35rem .55rem; color: var(--rust); }
+    .delete-message-button:hover { border-color: var(--rust); background: #fff0ed; }
     .message-list { display: grid; gap: .65rem; }
     .message-card { padding: 1rem; border: 1px solid var(--line); border-radius: 6px; background: #fffefa; }
     .message-top { display: flex; align-items: start; justify-content: space-between; gap: .8rem; }
@@ -377,8 +383,8 @@
 <section class="view" id="view-projects" aria-labelledby="projects-heading">
         <div class="section-top"><span class="eyebrow">Arsip pembelajaran</span><h1 class="section-heading" id="projects-heading">Karya dan<br>catatan kelas.</h1><p class="section-intro">Dua ruang untuk mengumpulkan tugas yang sedang saya kerjakan. Pilih kategori untuk melihat catatan dan karya di dalamnya.</p></div>
         <div class="project-categories">
-          <a class="project-category" href="#projects/diniyyah" aria-label="Lihat semua tugas Pelajaran Diniyyah"><div class="project-category-top"><span class="project-index">01 / PELAJARAN</span><span class="project-category-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M4 5.5C7 4 9.5 4.5 12 6v13c-2.5-1.5-5-2-8-0.5v-13ZM20 5.5C17 4 14.5 4.5 12 6v13c2.5-1.5 5-2 8-0.5v-13Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span></div><div><h2>Pelajaran<br>Diniyyah</h2><p>Catatan ibadah, hafalan, pemahaman hadith, dan sejarah yang membentuk cara pandang.</p></div><div class="project-category-bottom"><span class="project-count">4 catatan · Beragam materi</span><span class="category-arrow" aria-hidden="true">→</span></div></a>
-          <a class="project-category umum" href="#projects/umum" aria-label="Lihat semua tugas Pelajaran Umum"><div class="project-category-top"><span class="project-index">02 / PELAJARAN</span><span class="project-category-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4.5" width="17" height="15" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M7.5 9h9M7.5 12h9M7.5 15h5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span></div><div><h2>Pelajaran<br>Umum</h2><p>Proyek kelas, latihan bahasa, dan eksplorasi akademik yang terus bertambah.</p></div><div class="project-category-bottom"><span class="project-count">3 video · Bahasa Inggris</span><span class="category-arrow" aria-hidden="true">→</span></div></a>
+          <a class="project-category" href="#projects/diniyyah" aria-label="Lihat semua tugas Pelajaran Diniyyah"><div class="project-category-top"><span class="project-index">01 / PELAJARAN</span><span class="project-category-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><path d="M4 5.5C7 4 9.5 4.5 12 6v13c-2.5-1.5-5-2-8-0.5v-13ZM20 5.5C17 4 14.5 4.5 12 6v13c2.5-1.5 5-2 8-0.5v-13Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span></div><div><h2>Pelajaran<br>Diniyyah</h2><p>Catatan ibadah, hafalan, pemahaman hadith, dan sejarah yang membentuk cara pandang.</p></div><div class="project-category-bottom"><span class="project-count">2 catatan · Beragam materi</span><span class="category-arrow" aria-hidden="true">→</span></div></a>
+          <a class="project-category umum" href="#projects/umum" aria-label="Lihat semua tugas Pelajaran Umum"><div class="project-category-top"><span class="project-index">02 / PELAJARAN</span><span class="project-category-icon" aria-hidden="true"><svg width="25" height="25" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4.5" width="17" height="15" rx="1.5" stroke="currentColor" stroke-width="1.3"/><path d="M7.5 9h9M7.5 12h9M7.5 15h5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span></div><div><h2>Pelajaran<br>Umum</h2><p>Proyek kelas, latihan bahasa, dan eksplorasi akademik yang terus bertambah.</p></div><div class="project-category-bottom"><span class="project-count">3 video · 1 aplikasi web</span><span class="category-arrow" aria-hidden="true">→</span></div></a>
         </div>
 
 <div class="certificates-block" aria-labelledby="certificates-heading">
@@ -408,7 +414,7 @@
               </div>
               <div class="project-category-bottom">
                 <span class="project-count">12 Nov 2026 · Professional Certification</span>
-                <a class="category-link" href="certificate-MahirDev-ccd2c063-ddcc-4c71-8f51-80c8befeeeb0.png" target="_blank" rel="noopener noreferrer">Buka gambar ↗</a>
+                <a class="category-link" href="img/certificate-MahirDev-ccd2c063-ddcc-4c71-8f51-80c8befeeeb0.png" target="_blank" rel="noopener noreferrer">Buka gambar ↗</a>
               </div>
             </article>
 
@@ -516,7 +522,7 @@
               <div class="form-footer"><span class="form-help">Jangan cantumkan informasi pribadi. Pesan akan terlihat oleh siapa pun yang membuka halaman ini di browser yang sama.</span><button class="button small" type="submit">Kirim pesan <span aria-hidden="true">↗</span></button></div>
               <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
             </form>
-            <div class="wall-head"><h3>Salam dari pengunjung</h3><span class="wall-count" id="wall-count"></span></div>
+            <div class="wall-head"><h3>Salam dari pengunjung</h3><div class="wall-actions"><span class="wall-count" id="wall-count"></span><button class="admin-button" id="admin-toggle" type="button">Mode admin</button></div></div>
             <div class="message-list" id="message-list" aria-live="polite"></div>
           </section>
         </div>
@@ -534,14 +540,16 @@
       "use strict";
       const STORAGE_KEY = "student-portfolio-guestbook-v1";
       const LIKES_KEY = "student-portfolio-likes-v1";
+      const ADMIN_SESSION_KEY = "student-portfolio-admin-active-v1";
+      const ADMIN_PIN = "consisten";
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const app = { activeView: "", activeCategory: "diniyyah", activeFilter: "Semua", previousFocus: null, scene: null };
+      const app = { activeView: "", activeCategory: "diniyyah", activeFilter: "Semua", previousFocus: null, scene: null, isAdmin: sessionStorage.getItem(ADMIN_SESSION_KEY) === "true" };
       const projects = {
 diniyyah: {
           title: "Pelajaran Diniyyah",
           eyebrow: "Menuntut ilmu & beradab",
           description: "Jejak belajar yang terus bertumbuh — merangkum ibadah harian, hafalan, serta teladan dan hikmah sejarah Islam untuk bekal amal.",
-          filters: ["Semua", "TAHFIDZ", "MUTUN"],
+          filters: ["Semua", "Tahfidz & Tajwid", "Fiqh & Matan"],
           assignments: [
             {
               title: "TAHFIDZ",
@@ -569,13 +577,6 @@ umum: {
           ]
         }
       };
-const sampleMessages = [
-  { id: "sample-1", name: "Zein", role: "Teman sekelas", recipient: "Untuk pemilik portofolio", message: "Semangat terus belajarnya! Senang banget lihat proyek dan tugasnya tersusun rapi di sini. 🌿", createdAt: "2026-02-14T09:00:00.000Z" },
-  { id: "sample-2", name: "Mr. Sandika", role: "Guru", recipient: "Untuk semua pengunjung", message: "Halo semuanya! Semoga hari ini ada hal baru yang bisa kita pelajari dan syukuri bersama. ✨", createdAt: "2026-02-10T09:00:00.000Z" },
-];
-
-
-
       const escapeHTML = (value) => String(value).replace(/[&<>"']/g, (char) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[char]);
 
       function getRoute() {
@@ -654,11 +655,13 @@ function assignmentMarkup(item) {
       function getMessages() {
         try {
           const stored = localStorage.getItem(STORAGE_KEY);
-          if (stored === null) { localStorage.setItem(STORAGE_KEY, JSON.stringify(sampleMessages)); return sampleMessages.slice(); }
+          if (stored === null) { localStorage.setItem(STORAGE_KEY, "[]"); return []; }
           const parsed = JSON.parse(stored);
           if (!Array.isArray(parsed)) throw new TypeError("Guestbook data must be an array.");
-          return parsed.filter((item) => item && typeof item.id === "string" && typeof item.name === "string" && typeof item.message === "string");
-        } catch (error) { console.error("Could not read the guestbook from localStorage.", error); return sampleMessages.slice(); }
+          const messages = parsed.filter((item) => item && typeof item.id === "string" && typeof item.name === "string" && typeof item.message === "string" && !["sample-1", "sample-2"].includes(item.id));
+          if (messages.length !== parsed.length) localStorage.setItem(STORAGE_KEY, JSON.stringify(messages));
+          return messages;
+        } catch (error) { console.error("Could not read the guestbook from localStorage.", error); return []; }
       }
       function saveMessages(messages) {
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(messages)); return true; }
@@ -681,13 +684,16 @@ function assignmentMarkup(item) {
         const messages = getMessages().sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
         const likes = getLikes(), list = document.getElementById("message-list");
         list.replaceChildren();
+        updateAdminButton();
         messages.forEach((item) => {
           const card = document.createElement("article"); card.className = "message-card"; card.dataset.messageId = item.id;
           const isLiked = likes.has(item.id);
           card.innerHTML = `<div class="message-top"><div class="message-author"><span class="avatar" aria-hidden="true">${escapeHTML((item.name || "?").trim().charAt(0))}</span><span><strong>${escapeHTML(item.name)}</strong><span class="message-role">${escapeHTML(item.role || "Pengunjung")} · ${escapeHTML(formatDate(item.createdAt))}</span></span></div><span class="recipient-pill">${escapeHTML(item.recipient || "Untuk semua pengunjung")}</span></div>
             <p class="message-text">${escapeHTML(item.message)}</p><div class="message-bottom"><span class="message-date">Pesan baik, ruang baik.</span>
-            <button class="like-button" type="button" aria-pressed="${isLiked}" aria-label="${isLiked ? "Batalkan suka" : "Sukai"} pesan dari ${escapeHTML(item.name)}"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17s-6.5-3.8-6.5-8.3A3.7 3.7 0 0 1 10 6.5a3.7 3.7 0 0 1 6.5 2.2C16.5 13.2 10 17 10 17Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span>${isLiked ? "1" : "0"}</span></button></div>`;
+            <div class="wall-actions"><button class="like-button" type="button" aria-pressed="${isLiked}" aria-label="${isLiked ? "Batalkan suka" : "Sukai"} pesan dari ${escapeHTML(item.name)}"><svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17s-6.5-3.8-6.5-8.3A3.7 3.7 0 0 1 10 6.5a3.7 3.7 0 0 1 6.5 2.2C16.5 13.2 10 17 10 17Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg><span>${isLiked ? "1" : "0"}</span></button>${app.isAdmin ? `<button class="delete-message-button" type="button" data-delete="${escapeHTML(item.id)}" aria-label="Hapus pesan dari ${escapeHTML(item.name)}">Hapus</button>` : ""}</div></div>`;
           card.querySelector(".like-button").addEventListener("click", () => toggleLike(item.id));
+          const deleteButton = card.querySelector("[data-delete]");
+          if (deleteButton) deleteButton.addEventListener("click", () => deleteMessage(deleteButton.dataset.delete));
           list.append(card);
           if (item.id === insertedId && !reducedMotion && window.anime) window.anime({ targets: card, opacity: [0,1], translateY: [12,0], duration: 460, easing: "easeOutCubic" });
         });
@@ -697,6 +703,36 @@ function assignmentMarkup(item) {
         const likes = getLikes();
         if (likes.has(id)) likes.delete(id); else likes.add(id);
         if (saveLikes(likes)) renderGuestbook();
+      }
+      function updateAdminButton() {
+        const button = document.getElementById("admin-toggle");
+        button.textContent = app.isAdmin ? "Keluar admin" : "Mode admin";
+        button.classList.toggle("is-active", app.isAdmin);
+      }
+      function toggleAdminMode() {
+        if (app.isAdmin) {
+          sessionStorage.removeItem(ADMIN_SESSION_KEY);
+          app.isAdmin = false;
+          updateAdminButton();
+          renderGuestbook();
+          return;
+        }
+        const pin = window.prompt("Masukkan PIN admin:");
+        if (!pin) return;
+        if (pin.trim() !== ADMIN_PIN) {
+          window.alert("PIN admin salah.");
+          return;
+        }
+        sessionStorage.setItem(ADMIN_SESSION_KEY, "true");
+        app.isAdmin = true;
+        renderGuestbook();
+      }
+      function deleteMessage(id) {
+        if (!app.isAdmin) return;
+        const messages = getMessages();
+        const message = messages.find((item) => item.id === id);
+        if (!message || !window.confirm(`Hapus pesan dari ${message.name}?`)) return;
+        if (saveMessages(messages.filter((item) => item.id !== id))) renderGuestbook();
       }
       function submitGuestbook(event) {
         event.preventDefault();
@@ -785,6 +821,7 @@ function assignmentMarkup(item) {
         document.querySelectorAll(".mobile-nav a").forEach((link) => link.addEventListener("click",closeMobileNav));
         window.addEventListener("hashchange",route);
         document.getElementById("guest-form").addEventListener("submit",submitGuestbook);
+        document.getElementById("admin-toggle").addEventListener("click",toggleAdminMode);
         document.getElementById("modal-close").addEventListener("click",closeVideoPreview);
         document.getElementById("video-modal").addEventListener("click",(event) => { if (event.target.id === "video-modal") closeVideoPreview(); });
         document.addEventListener("keydown",(event) => { if (event.key === "Escape") { closeVideoPreview(); closeMobileNav(); } });
