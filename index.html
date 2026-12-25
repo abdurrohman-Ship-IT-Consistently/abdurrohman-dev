@@ -655,7 +655,10 @@ function assignmentMarkup(item) {
       function getMessages() {
         try {
           const stored = localStorage.getItem(STORAGE_KEY);
-          if (stored === null) { localStorage.setItem(STORAGE_KEY, "[]"); return []; }
+          if (stored === null) {
+            localStorage.setItem(STORAGE_KEY, "[]");
+            return [];
+          }
           const parsed = JSON.parse(stored);
           if (!Array.isArray(parsed)) throw new TypeError("Guestbook data must be an array.");
           const messages = parsed.filter((item) => item && typeof item.id === "string" && typeof item.name === "string" && typeof item.message === "string" && !["sample-1", "sample-2"].includes(item.id));
