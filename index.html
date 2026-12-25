@@ -218,8 +218,11 @@
     .wall-count { color: var(--muted); font-family: var(--mono); font-size: .65rem; }
     .wall-actions { display: flex; align-items: center; gap: .55rem; }
     .admin-button, .delete-message-button { min-height: 32px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font-size: .68rem; cursor: pointer; }
-    .admin-button { padding: .35rem .65rem; }
-    .admin-button.is-active { border-color: var(--rust); color: var(--rust); }
+    .admin-button { padding: .35rem .65rem; transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease; }
+    .admin-button:hover { border-color: var(--ink); background: var(--ink); color: #fff; transform: translateY(-2px); }
+    .admin-button:focus-visible { outline: 2px solid var(--rust); outline-offset: 2px; }
+    .admin-button.is-active { border-color: var(--rust); background: #fff0ed; color: var(--rust); }
+    .admin-button.is-active:hover { border-color: var(--rust); background: var(--rust); color: #fff; }
     .delete-message-button { min-width: 32px; padding: .35rem .55rem; color: var(--rust); }
     .delete-message-button:hover { border-color: var(--rust); background: #fff0ed; }
     .message-list { display: grid; gap: .65rem; }
